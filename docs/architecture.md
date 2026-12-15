@@ -32,6 +32,8 @@ Local-first static Progressive Web App (PWA). No backend, accounts, API keys or 
 ## Data and reporting safeguards
 - Autosave after each completed field or record edit; show saved/error state.
 - Never erase a record without confirmation; provide JSON backup/import for disaster recovery in addition to PDF/CSV.
+- JSON restore offers two explicit modes: merge upserts matching IDs and preserves records not present in the backup; replace clears all local survey data and restores the validated backup atomically. Replace requires confirmation. Unsupported versions, invalid records, duplicate IDs and broken relationships reject the entire restore with a record path; no rows are silently skipped.
+- Backup schema versions are validated independently of IndexedDB migrations. Legacy versions are accepted only with their historically available collections and documented defaults (for example, pre-Quick surveys default to detailed mode).
 - CSV: one file per record type, stable columns, escape delimiters/quotes/newlines and mitigate spreadsheet formula injection.
 - PDF: title and scope, asset/drawing, instrument checks, zones, all readings, defects/photo references, summary, limitations, hold points and engineer review. Page breaks and long tables must be tested.
 - Flag incomplete pre/post verification and unreliable readings; do not convert screening flags into engineering acceptance.
@@ -40,7 +42,7 @@ Local-first static Progressive Web App (PWA). No backend, accounts, API keys or 
 ## Deployment and future growth
 1. Develop locally with user-space Node.js tools; do not require global installs or admin rights.
 2. Test on Android/iOS browsers and offline mode before site use.
-3. Deploy static build to an approved HTTPS host, ideally via repository-based CI.
+3. Deploy static build to an approved HTTPS host, ideally via repository-based CI. The GitHub Pages workflow derives `VITE_BASE_PATH` from the Pages base path; local builds default to `/`. Set the repository's Pages source to **GitHub Actions** and adjust the workflow branch if the default branch is not `main`.
 4. Add Supabase or another approved hosted backend only if cross-device sync, authentication or team access becomes necessary. Keep storage behind a small interface to make migration easier.
 
 ## Known constraints

@@ -1,0 +1,6 @@
+{
+  "name": "Murphy Cover Meter Survey",
+  "description": "Mobile-first offline web application for recording electromagnetic reinforcement cover meter surveys on construction sites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -24,7 +24,7 @@
 - Test below/equal/above threshold, absent threshold, unreliable reading and inconsistent repeats.
 - Test CSV round trips, escaping and formula-injection protection.
 - Test PDF page breaks, long records, missing photos and incomplete surveys.
-- Verify IndexedDB persistence, offline reload, backup/restore and schema migrations.
+- Verify IndexedDB persistence, offline reload, backup merge/replace, invalid and legacy backups, restore rollback, and schema migrations.
 - Manually test touch usability on a phone before marking a feature complete.
 
 ## Definition of done

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="64" fill="#225A40" />
+  <rect x="0" y="432" width="512" height="80" fill="#8EC63F" />
+  <!-- Rebar grid lines -->
+  <g stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="14" stroke-linecap="round">
+    <line x1="96" y1="144" x2="416" y2="144" />
+    <line x1="96" y1="224" x2="416" y2="224" />
+    <line x1="96" y1="304" x2="416" y2="304" />
+    <line x1="160" y1="96" x2="160" y2="368" />
+    <line x1="256" y1="96" x2="256" y2="368" />
+    <line x1="352" y1="96" x2="352" y2="368" />
+  </g>
+  <!-- Bold Murphy M emblem -->
+  <path
+    d="M120 336V128h56l80 124 80-124h56v208h-50V208l-76 116h-20l-76-116v128h-50z"
+    fill="#FFFFFF"
+  />
+</svg>
