@@ -35,3 +35,5 @@ Implement in slices: (1) survey setup/storage, (2) readings/calculations, (3) de
 
 ## Boundaries
 No hardcoded project identity as the only usable option. No automatic structural acceptance. No silent averaging or omission of questionable data. No cloud upload of site records/photos without approval. No requirement for admin rights or globally installed tools.
+
+Push
